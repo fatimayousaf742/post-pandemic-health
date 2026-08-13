@@ -1,0 +1,43 @@
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Vector database / local data
+.chroma/
+chroma_db/
+chroma.sqlite3
+*.sqlite3
+chroma-data/
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+*.sublime-project
+*.sublime-workspace
+
+# System junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+build/
+dist/
+*.egg
